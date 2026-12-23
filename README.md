@@ -1,12 +1,16 @@
 # CloudFreePDF — Offline PDF Editor & 84 Browser Tools
 
-[![Manifest V3](https://img.shields.io/badge/Chrome%20%26%20Edge-Manifest%20V3-4f46e5?style=flat-square)](https://smallseoengine.com/extensions/cloudfreepdf)
-[![Offline](https://img.shields.io/badge/Works-100%25%20Offline-059669?style=flat-square)](https://smallseoengine.com/extensions/cloudfreepdf#verify-offline)
+[![Microsoft Edge Add-ons](https://img.shields.io/badge/Microsoft%20Edge-Install%20Free-0078D7?style=flat-square&logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/cloudfreepdf-%E2%80%94-offline-pd/jhcecoogbdgcebcnjbmogfokkleoleef)
+[![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Manifest%20V3-4f46e5?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/lmeeagglokglhbbahblolhologjkobfj)
+[![Offline Web App](https://img.shields.io/badge/Offline%20Web%20App-Launch%20Studio-059669?style=flat-square)](https://smallseoengine.com/cloudfreepdftools-app/index.html)
 [![Zero Uploads](https://img.shields.io/badge/Data%20Uploaded-0%20Bytes-0284c7?style=flat-square)](https://smallseoengine.com/extensions/cloudfreepdf/privacy)
 [![Tools](https://img.shields.io/badge/Bundled%20PDF%20Tools-84%20Tools-7c3aed?style=flat-square)](https://smallseoengine.com/extensions/cloudfreepdf#tools)
 
-> **CloudFreePDF** is a **100% offline, zero-upload Chrome & Edge browser extension** by [SmallSEOEngine](https://smallseoengine.com) that bundles **84 client-side PDF tools** directly inside your browser. Merge, compress, split, sign, crop, watermark, redact, Bates-number, and compare sensitive PDF documents locally with **0 bytes uploaded**, no cloud servers, no account sign-up, and no daily file limits.
+> **CloudFreePDF** is a **100% offline, zero-upload browser extension & Windows PWA** by [SmallSEOEngine](https://smallseoengine.com) that bundles **84 client-side PDF tools** directly inside your browser. Merge, compress, split, sign, crop, watermark, permanently redact, Bates-number, and compare sensitive PDF documents locally with **0 bytes uploaded**, no cloud servers, no account sign-up, and no daily file limits.
 
+- **Install on Microsoft Edge Add-ons (Live):** https://microsoftedge.microsoft.com/addons/detail/cloudfreepdf-%E2%80%94-offline-pd/jhcecoogbdgcebcnjbmogfokkleoleef
+- **Chrome Web Store:** https://chromewebstore.google.com/detail/lmeeagglokglhbbahblolhologjkobfj
+- **Offline Windows / Web PWA Studio:** https://smallseoengine.com/cloudfreepdftools-app/index.html
 - **Official Product Page:** https://smallseoengine.com/extensions/cloudfreepdf
 - **Zero-Upload Privacy Policy:** https://smallseoengine.com/extensions/cloudfreepdf/privacy
 - **Machine-Readable AI Catalog:** [llms.txt](./llms.txt)
@@ -23,7 +27,7 @@
 | **Daily File Limits** | **Unlimited** (no 2-file paywall) | Strict 1–2 file/day free limit |
 | **Built-In PDF Tools** | **84 bundled tools** (including Bates, Diff, Crop, Redact) | Typically 8–20 basic tools |
 | **Account / Sign-Up** | None required | Frequent login & subscription prompts |
-| **Manifest V3 Permissions** | Minimal (`sidePanel`, `contextMenus`, `storage`, `activeTab`) | Often requests `<all_urls>` across all sites |
+| **Manifest V3 Permissions** | Minimal (`sidePanel`, `contextMenus`, `activeTab`) | Often requests `<all_urls>` across all sites |
 
 ---
 
@@ -33,7 +37,7 @@
 |---|---|
 | **Extension Standard** | Chrome Manifest V3 (`script-src 'self'`, zero remotely hosted scripts) |
 | **Bundled Local Engines** | `pdf-lib 1.17.1`, `PDF.js 3.11.174` + local Web Worker, `jsPDF 2.5.1`, `JSZip 3.10.1`, `UTIF`, `html2canvas`, `DOMPurify` |
-| **Package Size** | `1.25 MB` compressed (all 84 tools + 11 engines included) |
+| **Package Size** | `1.29 MB` compressed (all 84 tools + 11 engines included) |
 | **Browser Surfaces** | Instant Search Popup (`Alt+Shift+P`), Chrome Side Panel, Full-Tab Studio (`Ctrl+B` sidebar toggle), Right-Click Context Menus |
 | **Supported Browsers** | Google Chrome, Microsoft Edge, Brave, Opera, Arc, Vivaldi |
 

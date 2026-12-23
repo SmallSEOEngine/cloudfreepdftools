@@ -10,15 +10,14 @@
 ## 2. Zero Data Collection or Tracking
 CloudFreePDF does not collect, log, sell, or share personal information, browsing history, document contents, IP addresses, or analytics telemetry.
 
-## 3. On-Device Preferences Only
-Local browser storage is used strictly on your device to save UI settings (Dark/Light mode, pinned favorites, sidebar collapse state).
+## 3. On-Device Preferences & Vault Only
+Standard browser `localStorage` and `IndexedDB` are used strictly on your device to save UI settings (Dark/Light mode, pinned favorites, recent tools, sidebar state) and your optional Offline Signatures & Stamps Vault.
 
 ## 4. Manifest V3 Permission Disclosures
 | Permission | Purpose |
 |---|---|
-| `sidePanel` | Opens CloudFreePDF inside Chrome's native Side Panel alongside any active tab. |
+| `sidePanel` | Opens CloudFreePDF inside Chrome/Edge's native Side Panel alongside any active tab. |
 | `contextMenus` | Adds optional right-click shortcuts on PDF links and images to launch a local tool. |
-| `storage` | Persists UI preferences (theme, pinned favorites, sidebar state) locally on-device. |
 | `activeTab` | Detects if the active tab is a PDF only when you click the extension icon. |
 
 ## 5. Contact

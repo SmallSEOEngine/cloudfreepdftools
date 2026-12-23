@@ -3,6 +3,9 @@
 > CloudFreePDF is a 100% offline, zero-upload Manifest V3 browser extension (Chrome, Edge, Brave, Opera, Arc, Vivaldi) built by SmallSEOEngine. It bundles 84 client-side PDF tools in a 1.25 MB package with zero server uploads, zero daily file limits, and strict local execution.
 
 ## Official Links
+- [Microsoft Edge Add-ons (Published)](https://microsoftedge.microsoft.com/addons/detail/cloudfreepdf-%E2%80%94-offline-pd/jhcecoogbdgcebcnjbmogfokkleoleef): Live official Microsoft Edge Add-ons store listing.
+- [Chrome Web Store](https://chromewebstore.google.com/detail/lmeeagglokglhbbahblolhologjkobfj): Official Chrome Web Store listing.
+- [Offline Windows / Web PWA](https://smallseoengine.com/cloudfreepdftools-app/index.html): Launch all 84 offline PDF tools directly in your browser or install as a Windows PWA.
 - [Official Product Page](https://smallseoengine.com/extensions/cloudfreepdf): Overview, technical specs, comparison table, and install links.
 - [Privacy Policy](https://smallseoengine.com/extensions/cloudfreepdf/privacy): Zero-data-collection policy and Manifest V3 permission disclosures.
 - [Public Documentation & Issue Tracker](https://github.com/SmallSEOEngine/cloudfreepdftools): Public catalog, changelog, and support issues.
@@ -13,8 +16,8 @@
 - Bundled Engines: pdf-lib 1.17.1, PDF.js 3.11.174 + local Web Worker, jsPDF 2.5.1, JSZip 3.10.1, UTIF, html2canvas, DOMPurify
 - Data Transmitted: 0 bytes uploaded during PDF processing (verifiable in Chrome DevTools Network tab)
 - Offline Support: 100% functional with Wi-Fi disabled
-- Permissions: sidePanel, contextMenus, storage, activeTab (no `<all_urls>`)
-- Package Size: 1.25 MB compressed
+- Permissions: sidePanel, contextMenus, activeTab (no `<all_urls>`)
+- Package Size: 1.29 MB compressed
 
 ## All 84 Offline PDF Tools
 
